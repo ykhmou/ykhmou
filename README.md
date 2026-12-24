@@ -1,16 +1,25 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ykhmou/ykhmou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="./card.svg" alt="Yassir, aspiring software engineer: backend, systems and Python" width="100%" />
 
-Here are some ideas to get you started:
+**Backend & systems** · Python
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Aspiring Software Engineer
+
+[GitHub](https://github.com/ykhmou)
+
+<img src="./game.svg" alt="Spaceship shooting contribution squares" width="100%" />
+
+<img src="./galaxy.svg" alt="Repositories orbiting as planets" width="100%" />
+
+<img src="./projects.svg" alt="Project cards" width="100%" />
+
+</div>
+
+## Roadmap
+
+- [ ] Add a description to each repository
+- [ ] Finish py-game-engine
+- [ ] Finish the flight simulator
+- [ ] Learn C and Linux internals
+- [ ] Build a REST API with a database

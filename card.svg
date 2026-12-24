@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" width="860" height="420">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#e6edf3}.m{fill:#8b949e}.g{fill:#3fb950}.c{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect x="1" y="1" width="858" height="418" rx="12" fill="#0d1117" stroke="#30363d"/>
+<circle cx="24" cy="22" r="6" fill="#ff5f56"/><circle cx="44" cy="22" r="6" fill="#ffbd2e"/><circle cx="64" cy="22" r="6" fill="#27c93f"/>
+<path d="M1 44H859" stroke="#30363d"/>
+<text x="430" y="27" font-size="13" class="m" text-anchor="middle">ykhmou@github: ~</text>
+<text x="32" y="82" font-size="15" class="g" >$ whoami</text>
+<text x="32" y="126" font-size="38" class="" font-weight="bold">Yassir</text>
+<rect class="c" x="180" y="96" width="16" height="34" fill="#3fb950"/>
+<text x="32" y="154" font-size="15" class="m" >Aspiring Software Engineer | Backend &amp; systems | Python</text>
+<text x="32" y="194" font-size="15" class="g" >$ git stats</text>
+<text x="32" y="232" font-size="28" class="" >3</text>
+<text x="32" y="254" font-size="13" class="m" >repositories</text>
+<text x="237" y="232" font-size="28" class="" >0</text>
+<text x="237" y="254" font-size="13" class="m" >stars</text>
+<text x="442" y="232" font-size="28" class="" >1,006</text>
+<text x="442" y="254" font-size="13" class="m" >contributions</text>
+<text x="647" y="232" font-size="28" class="" >0</text>
+<text x="647" y="254" font-size="13" class="m" >followers</text>
+<text x="32" y="298" font-size="15" class="g" >$ git log --weekly</text>
+<text x="32" y="350" font-size="14" class="m" >activity graph appears after the first workflow run</text>
+</svg>
